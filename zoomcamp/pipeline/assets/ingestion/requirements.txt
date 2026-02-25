@@ -1,0 +1,6 @@
+# Python dependencies for the trips ingestion asset
+# keep versions pinned for reproducibility
+pandas==2.2.0
+pyarrow==13.0.0
+requests==2.31.0
+
